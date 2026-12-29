@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azwadfawadhasan.github.io/volume_rocker_apk/sitemap.xml

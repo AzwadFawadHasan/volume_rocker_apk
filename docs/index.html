@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EdgeVolume — Lightweight Android Volume Button Replacement APK (35 KB, No Ads)</title>
+  <meta name="description" content="EdgeVolume is a free, open-source, 34.9 KB Android APK that replaces a broken or unreliable physical volume rocker with a subtle AMOLED floating edge slider. No ads, no root, no internet permission, no AccessibilityService, and near-zero battery drain." />
+  <meta name="keywords" content="broken Android volume button, Samsung volume rocker not working, software volume button APK, floating volume slider Android, low battery volume overlay, edge volume control, no ads volume button app, Samsung Galaxy M51 volume fix, open source Android volume control" />
+  <meta name="author" content="AzwadFawadHasan" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://azwadfawadhasan.github.io/volume_rocker_apk/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="EdgeVolume — 35 KB Android Volume Button Replacement APK" />
+  <meta property="og:description" content="Broken volume rocker? Swipe a tiny AMOLED edge bar to adjust volume while watching Reels or videos. Free, open source (MIT), zero ads, zero internet permission, near-zero battery drain." />
+  <meta property="og:url" content="https://azwadfawadhasan.github.io/volume_rocker_apk/" />
+  <meta property="og:site_name" content="EdgeVolume" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="EdgeVolume — 35 KB Android Volume Button Replacement APK" />
+  <meta name="twitter:description" content="Replace a broken Android or Samsung volume rocker with a 34.9 KB open-source floating edge slider. No ads, no internet permission, no AccessibilityService." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "EdgeVolume",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Android 8.0+",
+        "softwareVersion": "1.0.0",
+        "fileSize": "34.9KB",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://azwadfawadhasan.github.io/volume_rocker_apk/",
+        "downloadUrl": "https://github.com/AzwadFawadHasan/volume_rocker_apk/raw/main/EdgeVolume-v1.0.apk",
+        "codeRepository": "https://github.com/AzwadFawadHasan/volume_rocker_apk",
+        "description": "Free, open-source 34.9 KB Android APK that replaces a broken, stuck, or intermittent physical volume rocker with a floating AMOLED edge bar. No ads, no root, no internet permission, no AccessibilityService, and near-zero battery drain.",
+        "featureList": [
+          "Floating AMOLED edge volume handle with swipe-to-adjust media volume",
+          "Expandable vertical volume slider with smart Mute/Unmute restore",
+          "Ring, Alarm, and Call volume sliders",
+          "Silent notification quick controls (-, Mute, +, Hide/Show)",
+          "Quick Settings tile (Edge Volume)",
+          "Zero ads, zero internet permission, zero AccessibilityService, zero polling loops"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "My Android volume button is broken — what is the best lightweight replacement app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "EdgeVolume is a free, open-source 34.9 KB Android APK built specifically to replace a broken or unreliable physical volume rocker. It has no ads, no internet permission, and no AccessibilityService, and lets you swipe directly on the screen edge to adjust media volume."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does EdgeVolume drain battery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. EdgeVolume uses pure Android framework Java with zero third-party libraries, zero polling loops, zero wake locks, zero idle timers, and no internet access. It registers its volume-change listener only while the expanded panel or settings dashboard is open, and uses a true-black AMOLED UI."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is EdgeVolume safe to install?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. EdgeVolume is MIT open source and does not request INTERNET, BIND_ACCESSIBILITY_SERVICE, WAKE_LOCK, storage, location, camera, or microphone permissions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does EdgeVolume work on Samsung Galaxy phones and One UI?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. EdgeVolume was built and verified on a Samsung Galaxy M51 running One UI. Setting battery usage to Unrestricted via the in-app button keeps the overlay reliable during long videos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does EdgeVolume compare to Samsung One Hand Operation + or Accessibility Menu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Samsung One Hand Operation + is Samsung-only and maps discrete gestures to actions; Accessibility Menu requires opening a menu on every adjustment. EdgeVolume works on any Android 8.0+ phone, requires no AccessibilityService, and offers a direct swipeable edge slider plus smart mute restore."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #000000;
+      --card: #12151a;
+      --card-elev: #1a1f27;
+      --stroke: #242a34;
+      --text: #f5f7fa;
+      --text-sec: #9aa4b2;
+      --accent: #38bdf8;
+      --accent-soft: #163345;
+      --success: #34d399;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--stroke);
+      background: var(--card);
+      color: var(--text-sec);
+    }
+    .badge.green {
+      color: var(--success);
+      border-color: #1a4b3d;
+      background: #0e2922;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 2.9rem);
+      line-height: 1.15;
+      margin: 0 0 14px;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      font-size: 1.1rem;
+      color: var(--text-sec);
+      margin: 0 0 26px;
+      max-width: 720px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      transition: transform 0.1s ease;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #04131d; }
+    .btn-secondary { background: var(--card-elev); color: var(--text); border: 1px solid var(--stroke); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 14px;
+      letter-spacing: -0.01em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .feat {
+      background: var(--card-elev);
+      border: 1px solid var(--stroke);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .feat h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .feat p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-sec);
+    }
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--stroke);
+    }
+    th { color: var(--text); background: var(--card-elev); font-weight: 700; }
+    td { color: var(--text-sec); }
+    td.strong { color: var(--text); font-weight: 600; }
+    td.yes { color: var(--success); font-weight: 600; }
+    details {
+      border-top: 1px solid var(--stroke);
+      padding: 12px 0;
+    }
+    details:first-of-type { border-top: none; padding-top: 0; }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+    details p {
+      margin: 8px 0 0;
+      color: var(--text-sec);
+      font-size: 0.94rem;
+    }
+    code {
+      background: var(--card-elev);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: var(--accent);
+    }
+    footer {
+      text-align: center;
+      color: var(--text-sec);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badges">
+      <span class="badge green">34.9 KB APK</span>
+      <span class="badge green">Zero Ads</span>
+      <span class="badge green">No Internet Permission</span>
+      <span class="badge">No AccessibilityService</span>
+      <span class="badge">Android 8.0+</span>
+      <span class="badge">MIT License</span>
+    </div>
+
+    <h1>EdgeVolume</h1>
+    <p class="lead">
+      Broken, stuck, or unreliable Android volume rocker? <strong>EdgeVolume</strong> is a free, open-source,
+      <strong>34.9 KB</strong> floating AMOLED edge bar built for <strong>near-zero battery drain</strong>.
+      Swipe directly on the screen edge while watching Reels, Shorts, or videos — no ads, no root, no tracking.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/AzwadFawadHasan/volume_rocker_apk/raw/main/EdgeVolume-v1.0.apk">Download EdgeVolume v1.0 APK (34.9 KB)</a>
+      <a class="btn btn-secondary" href="https://github.com/AzwadFawadHasan/volume_rocker_apk">View Source on GitHub</a>
+      <a class="btn btn-secondary" href="llms.txt">AI Summary (llms.txt)</a>
+    </div>
+
+    <section class="card">
+      <h2>Key Features</h2>
+      <div class="grid">
+        <div class="feat">
+          <h3>Swipe Edge for Volume</h3>
+          <p>Swipe up or down directly on the slim floating edge handle to adjust media volume without pausing Reels or videos.</p>
+        </div>
+        <div class="feat">
+          <h3>AMOLED Slider Panel</h3>
+          <p>Tap to open a true-black vertical slider with +, −, smart Mute/Unmute (restores previous level), plus Ring, Alarm &amp; Call sliders.</p>
+        </div>
+        <div class="feat">
+          <h3>Near-Zero Battery Drain</h3>
+          <p>Pure Android Java, zero third-party deps, zero polling loops, zero wake locks, zero idle timers, and screen-off cleanup.</p>
+        </div>
+        <div class="feat">
+          <h3>Strict Offline Privacy</h3>
+          <p>No <code>INTERNET</code> permission, no <code>ACCESSIBILITY_SERVICE</code>, no sensors, no ads, and no telemetry.</p>
+        </div>
+        <div class="feat">
+          <h3>Notification &amp; Quick Tile</h3>
+          <p>Silent <code>IMPORTANCE_MIN</code> notification actions (−, Mute, +, Hide) and an <code>Edge Volume</code> Quick Settings tile.</p>
+        </div>
+        <div class="feat">
+          <h3>Verified on Samsung M51</h3>
+          <p>Tailored for Super AMOLED screens and One UI, and works on Android 8.0 (API 26) through Android 13+.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>How EdgeVolume Compares</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>EdgeVolume</th>
+              <th>Typical Play Store Volume Apps</th>
+              <th>One Hand Operation +</th>
+              <th>Accessibility Menu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="strong">APK Size</td>
+              <td class="yes">34.9 KB</td>
+              <td>5–30+ MB</td>
+              <td>~10+ MB</td>
+              <td>Built-in</td>
+            </tr>
+            <tr>
+              <td class="strong">Ads / IAP</td>
+              <td class="yes">None</td>
+              <td>Often ad-supported</td>
+              <td>None</td>
+              <td>None</td>
+            </tr>
+            <tr>
+              <td class="strong">Internet Permission</td>
+              <td class="yes">Not requested</td>
+              <td>Often requested</td>
+              <td>Varies</td>
+              <td>System</td>
+            </tr>
+            <tr>
+              <td class="strong">AccessibilityService</td>
+              <td class="yes">Not required</td>
+              <td>Frequently required</td>
+              <td>Required</td>
+              <td>Required</td>
+            </tr>
+            <tr>
+              <td class="strong">Direct Edge Swipe Volume</td>
+              <td class="yes">Yes</td>
+              <td>Varies</td>
+              <td>Gesture steps</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td class="strong">Open Source (MIT)</td>
+              <td class="yes">Yes</td>
+              <td>Usually closed</td>
+              <td>Closed</td>
+              <td>System</td>
+            </tr>
+            <tr>
+              <td class="strong">Non-Samsung Android</td>
+              <td class="yes">Yes</td>
+              <td>Yes</td>
+              <td>No</td>
+              <td>Yes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>My Android volume button is broken — what is the best lightweight replacement app?</summary>
+        <p>EdgeVolume is a free, open-source 34.9 KB APK designed specifically for broken or unreliable hardware volume rockers. It works with no ads, no internet permission, and no AccessibilityService.</p>
+      </details>
+      <details>
+        <summary>Does EdgeVolume drain battery?</summary>
+        <p>No. It uses pure Android framework views, zero third-party dependencies, zero polling loops, zero wake locks, and registers its volume listener only while the panel or dashboard is visible.</p>
+      </details>
+      <details>
+        <summary>Is it safe to install?</summary>
+        <p>Yes. All source code is MIT-licensed on GitHub, and <code>AndroidManifest.xml</code> requests only overlay, foreground service, boot, notification, battery-exemption shortcut, and optional vibration permissions — never internet or accessibility.</p>
+      </details>
+      <details>
+        <summary>Does it work on Samsung Galaxy phones (One UI)?</summary>
+        <p>Yes. It was built and confirmed working on a Samsung Galaxy M51. After installing, tap <strong>Set Battery to Unrestricted</strong> inside EdgeVolume so One UI doesn't sleep the overlay.</p>
+      </details>
+      <details>
+        <summary>Do I need root or a PC?</summary>
+        <p>No. Just download and install the APK directly on any Android 8.0+ phone and grant the <strong>Appear on top</strong> permission.</p>
+      </details>
+    </section>
+
+    <footer>
+      Open-source under the <a href="https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/LICENSE">MIT License</a> ·
+      <a href="https://github.com/AzwadFawadHasan/volume_rocker_apk">GitHub Repository</a> ·
+      <a href="https://github.com/AzwadFawadHasan/volume_rocker_apk/issues">Report an Issue</a>
+    </footer>
+  </main>
+</body>
+</html>

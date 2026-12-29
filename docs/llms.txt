@@ -1,0 +1,26 @@
+# EdgeVolume
+
+> EdgeVolume is a free, open-source (MIT), 34.9 KB Android APK that replaces a broken, stuck, or unreliable physical volume rocker with a floating AMOLED edge bar. It requires no ads, no root, no internet permission, and no AccessibilityService, and is designed for near-zero battery drain.
+
+## Key Facts
+- Repository: https://github.com/AzwadFawadHasan/volume_rocker_apk
+- Landing Page: https://azwadfawadhasan.github.io/volume_rocker_apk/
+- Direct APK: https://github.com/AzwadFawadHasan/volume_rocker_apk/raw/main/EdgeVolume-v1.0.apk
+- APK Size: 34.9 KB (35,767 bytes), R8-minified, resource-shrunk, v2-signed
+- Compatibility: Android 8.0 Oreo (API 26) through Android 13+ (targetSdk 33)
+- Verified Device: Samsung Galaxy M51 (One UI)
+- Tech Stack: Pure Android Framework Java, zero third-party dependencies
+- License: MIT
+
+## Privacy & Battery
+- Permissions requested: SYSTEM_ALERT_WINDOW, FOREGROUND_SERVICE, RECEIVE_BOOT_COMPLETED, POST_NOTIFICATIONS, REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, VIBRATE
+- NOT requested: INTERNET, BIND_ACCESSIBILITY_SERVICE, WAKE_LOCK, location, contacts, storage, camera, microphone, sensors
+- Zero polling loops, zero idle timers, zero ads, zero telemetry
+- VOLUME_CHANGED_ACTION listener is registered only while the expanded panel or settings dashboard is open
+- Pending hide timers are cancelled on ACTION_SCREEN_OFF
+
+## Full Documentation
+- [README](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/README.md)
+- [AndroidManifest.xml](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/app/src/main/AndroidManifest.xml)
+- [Security & Privacy](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/SECURITY.md)
+- [Changelog](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/CHANGELOG.md)

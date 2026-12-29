@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgeVolume</string>
+    <string name="tile_label">Edge Volume</string>
+    <string name="notif_channel_name">Edge Volume Handle</string>
+    <string name="notif_channel_desc">Keeps the lightweight floating volume handle ready with silent quick controls.</string>
+</resources>

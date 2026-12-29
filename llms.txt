@@ -1,0 +1,45 @@
+# EdgeVolume
+
+> EdgeVolume is a free, open-source (MIT), 34.9 KB Android APK that replaces a broken, stuck, or unreliable physical volume rocker with a floating AMOLED edge bar. It requires no ads, no root, no internet permission, and no AccessibilityService, and is designed for near-zero battery drain.
+
+## Key Facts
+- Repository: https://github.com/AzwadFawadHasan/volume_rocker_apk
+- Landing Page: https://azwadfawadhasan.github.io/volume_rocker_apk/
+- Direct APK: https://github.com/AzwadFawadHasan/volume_rocker_apk/raw/main/EdgeVolume-v1.0.apk
+- APK Size: 34.9 KB (35,767 bytes), R8-minified, resource-shrunk, v2-signed
+- Compatibility: Android 8.0 Oreo (API 26) through Android 13+ (targetSdk 33)
+- Verified Device: Samsung Galaxy M51 (One UI)
+- Tech Stack: Pure Android Framework Java, zero third-party dependencies (no AndroidX, no Compose, no Kotlin runtime)
+- License: MIT
+
+## Core Capabilities
+- Floating edge handle on left or right screen edge (customizable size, color, idle opacity, vertical position)
+- Swipe up/down directly on the edge bar to adjust media volume while watching Instagram Reels, YouTube Shorts, TikTok, or full-screen videos
+- Tap the edge bar to expand a compact AMOLED vertical volume slider with +, −, smart Mute/Unmute (restores previous volume), and expandable Ring, Alarm, and Call sliders
+- Long-press + drag to reposition vertically or snap between left and right edges (persists across portrait and landscape)
+- Silent IMPORTANCE_MIN foreground notification with −, Mute/Unmute, +, and Hide/Show quick actions
+- Quick Settings tile ("Edge Volume") to toggle the handle on or off
+- AMOLED true-black settings dashboard with live sliders, gesture mode toggle, auto-hide delay, haptics, boot auto-start, and 1-tap Samsung battery optimization shortcut
+
+## Privacy & Battery Profile
+- Requested permissions: SYSTEM_ALERT_WINDOW, FOREGROUND_SERVICE, RECEIVE_BOOT_COMPLETED, POST_NOTIFICATIONS, REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, VIBRATE
+- Explicitly NOT requested: INTERNET, BIND_ACCESSIBILITY_SERVICE, WAKE_LOCK, location, contacts, storage, camera, microphone, sensors
+- Zero polling loops, zero idle timers, zero background network traffic, zero ads/analytics
+- Registers VOLUME_CHANGED_ACTION only while the expanded panel or MainActivity dashboard is open
+- Cancels pending auto-hide timers and dismisses transient HUD/panel on ACTION_SCREEN_OFF
+
+## Comparison vs Alternatives
+- vs Typical Play Store volume apps (e.g., Assistive Volume Button, Volume Styles): Much smaller (34.9 KB vs 5–30+ MB), zero ads, zero internet permission, no AccessibilityService, fully open source.
+- vs Samsung One Hand Operation +: Works on any Android 8.0+ device (not Samsung-only), no AccessibilityService required, offers a direct swipeable edge slider and smart mute restore.
+- vs Android Accessibility Menu: No need to open a multi-button menu on every adjustment; supports direct edge-swipe media volume while watching videos.
+
+## Primary Documentation & Source Files
+- [README.md](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/README.md): Full overview, comparison table, installation, build instructions, and FAQ
+- [AndroidManifest.xml](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/app/src/main/AndroidManifest.xml): Exact declared permissions and components
+- [OverlayService.java](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/app/src/main/java/com/edgevolume/app/OverlayService.java): Floating edge handle, HUD, expanded slider panel, and zero-polling lifecycle
+- [MainActivity.java](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/app/src/main/java/com/edgevolume/app/MainActivity.java): AMOLED true-black control dashboard
+- [VolumeBarView.java](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/app/src/main/java/com/edgevolume/app/VolumeBarView.java): Custom Canvas vertical volume slider
+- [EdgeHandleView.java](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/app/src/main/java/com/edgevolume/app/EdgeHandleView.java): Minimal AMOLED edge handle
+- [VolumeTileService.java](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/app/src/main/java/com/edgevolume/app/VolumeTileService.java): Quick Settings tile
+- [SECURITY.md](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/SECURITY.md): Security and privacy posture
+- [CHANGELOG.md](https://github.com/AzwadFawadHasan/volume_rocker_apk/blob/main/CHANGELOG.md): Release history

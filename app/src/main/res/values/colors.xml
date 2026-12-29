@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_amoled">#000000</color>
+    <color name="bg_card">#12151A</color>
+    <color name="bg_card_elevated">#1A1F27</color>
+    <color name="stroke_subtle">#252B36</color>
+    <color name="text_primary">#F5F7FA</color>
+    <color name="text_secondary">#9AA4B2</color>
+    <color name="text_muted">#667085</color>
+    <color name="accent">#38BDF8</color>
+    <color name="accent_soft">#1E3A4C</color>
+    <color name="success">#34D399</color>
+    <color name="warning">#FBBF24</color>
+    <color name="danger">#F87171</color>
+</resources>
