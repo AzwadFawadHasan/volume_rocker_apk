@@ -21,11 +21,14 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install Android 33 SDK platform & build-tools
-        run: sdkmanager "platforms;android-33" "build-tools;34.0.0"
+        shell: bash
+        run: |
+          SDKMANAGER="${ANDROID_HOME:-/usr/local/lib/android/sdk}/cmdline-tools/latest/bin/sdkmanager"
+          set +o pipefail
+          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          set -o pipefail
+          "$SDKMANAGER" "platforms;android-33" "build-tools;30.0.3" "build-tools;34.0.0"
 
       - name: Set up Gradle 7.5
         uses: gradle/actions/setup-gradle@v4
