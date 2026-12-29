@@ -15,10 +15,12 @@
   <meta property="og:description" content="Broken volume rocker? Swipe a tiny AMOLED edge bar to adjust volume while watching Reels or videos. Free, open source (MIT), zero ads, zero internet permission, near-zero battery drain." />
   <meta property="og:url" content="https://azwadfawadhasan.github.io/volume_rocker_apk/" />
   <meta property="og:site_name" content="EdgeVolume" />
+  <meta property="og:image" content="https://azwadfawadhasan.github.io/volume_rocker_apk/screenshots/dashboard-edge-handle.jpg" />
 
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="EdgeVolume — 35 KB Android Volume Button Replacement APK" />
   <meta name="twitter:description" content="Replace a broken Android or Samsung volume rocker with a 34.9 KB open-source floating edge slider. No ads, no internet permission, no AccessibilityService." />
+  <meta name="twitter:image" content="https://azwadfawadhasan.github.io/volume_rocker_apk/screenshots/dashboard-edge-handle.jpg" />
 
   <script type="application/ld+json">
   {
@@ -41,6 +43,10 @@
         "url": "https://azwadfawadhasan.github.io/volume_rocker_apk/",
         "downloadUrl": "https://github.com/AzwadFawadHasan/volume_rocker_apk/raw/main/EdgeVolume-v1.0.apk",
         "codeRepository": "https://github.com/AzwadFawadHasan/volume_rocker_apk",
+        "screenshot": [
+          "https://azwadfawadhasan.github.io/volume_rocker_apk/screenshots/dashboard-edge-handle.jpg",
+          "https://azwadfawadhasan.github.io/volume_rocker_apk/screenshots/dashboard-full.jpg"
+        ],
         "description": "Free, open-source 34.9 KB Android APK that replaces a broken, stuck, or intermittent physical volume rocker with a floating AMOLED edge bar. No ads, no root, no internet permission, no AccessibilityService, and near-zero battery drain.",
         "featureList": [
           "Floating AMOLED edge volume handle with swipe-to-adjust media volume",
@@ -250,6 +256,28 @@
       font-size: 0.88em;
       color: var(--accent);
     }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      align-items: start;
+    }
+    .shot {
+      margin: 0;
+      text-align: center;
+    }
+    .shot img {
+      width: 100%;
+      max-width: 280px;
+      height: auto;
+      border-radius: 16px;
+      border: 1px solid var(--stroke);
+    }
+    .shot figcaption {
+      margin-top: 8px;
+      font-size: 0.86rem;
+      color: var(--text-sec);
+    }
     footer {
       text-align: center;
       color: var(--text-sec);
@@ -281,6 +309,20 @@
       <a class="btn btn-secondary" href="https://github.com/AzwadFawadHasan/volume_rocker_apk">View Source on GitHub</a>
       <a class="btn btn-secondary" href="llms.txt">AI Summary (llms.txt)</a>
     </div>
+
+    <section class="card">
+      <h2>Screenshots (Samsung Galaxy M51)</h2>
+      <div class="shots">
+        <figure class="shot">
+          <img src="screenshots/dashboard-edge-handle.jpg" alt="EdgeVolume AMOLED true-black Android volume control dashboard with subtle floating edge handle visible on the right edge of a Samsung Galaxy M51" loading="lazy" />
+          <figcaption><strong>Main Dashboard + Edge Handle</strong> — Live sliders &amp; subtle cyan bar on the right edge</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="screenshots/dashboard-full.jpg" alt="EdgeVolume full settings view showing volume controls, edge handle customization, gesture modes, opacity, auto-hide delay, and battery optimization shortcut" loading="lazy" />
+          <figcaption><strong>Full Settings View</strong> — Edge side, gesture mode, size, opacity &amp; battery controls</figcaption>
+        </figure>
+      </div>
+    </section>
 
     <section class="card">
       <h2>Key Features</h2>

@@ -27,6 +27,23 @@
 
 ---
 
+## Screenshots (Samsung Galaxy M51)
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/dashboard-edge-handle.jpg" width="280" alt="EdgeVolume AMOLED true-black Android volume control dashboard with subtle floating edge handle visible on the right edge of a Samsung Galaxy M51" /><br />
+      <sub><strong>Main Dashboard + Floating Edge Handle</strong><br />Live sliders &amp; subtle cyan bar on the right edge</sub>
+    </td>
+    <td align="center" valign="top">
+      <img src="docs/screenshots/dashboard-full.jpg" width="220" alt="EdgeVolume full settings view showing volume controls, edge handle customization, gesture modes, opacity, auto-hide delay, and battery optimization shortcut" /><br />
+      <sub><strong>Full Settings (Scrolling View)</strong><br />Edge side, gesture mode, size, opacity &amp; battery controls</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Why EdgeVolume? (Comparison With Existing Solutions)
 
 There are several ways to replace a broken Android volume rocker. Here is how **EdgeVolume** compares objectively against popular alternatives:
