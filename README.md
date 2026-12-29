@@ -5,7 +5,13 @@
 [![APK Size](https://img.shields.io/badge/APK%20Size-34.9%20KB-38BDF8.svg)](#download)
 [![No Ads](https://img.shields.io/badge/Ads-None-34D399.svg)](#permissions--privacy)
 [![Internet Permission](https://img.shields.io/badge/Internet%20Permission-Not%20Requested-34D399.svg)](#permissions--privacy)
+[![Build APK](https://github.com/AzwadFawadHasan/volume_rocker_apk/actions/workflows/build.yml/badge.svg)](https://github.com/AzwadFawadHasan/volume_rocker_apk/actions/workflows/build.yml)
 [![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=AzwadFawadHasan.volume_rocker_apk)](https://github.com/AzwadFawadHasan/volume_rocker_apk)
+[![GitHub Stars](https://img.shields.io/github/stars/AzwadFawadHasan/volume_rocker_apk?style=flat&color=38BDF8)](https://github.com/AzwadFawadHasan/volume_rocker_apk/stargazers)
+[![Forks](https://img.shields.io/github/forks/AzwadFawadHasan/volume_rocker_apk?style=flat&color=38BDF8)](https://github.com/AzwadFawadHasan/volume_rocker_apk/network/members)
+[![Open Issues](https://img.shields.io/github/issues/AzwadFawadHasan/volume_rocker_apk?color=34D399)](https://github.com/AzwadFawadHasan/volume_rocker_apk/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/AzwadFawadHasan/volume_rocker_apk?color=34D399)](https://github.com/AzwadFawadHasan/volume_rocker_apk/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/AzwadFawadHasan/volume_rocker_apk?color=38BDF8)](https://github.com/AzwadFawadHasan/volume_rocker_apk)
 
 **EdgeVolume** is a free, open-source, **34.9 KB** Android APK that replaces a broken, stuck, or unreliable physical volume rocker with a subtle, AMOLED-friendly floating edge bar — built for **near-zero battery drain**, **no ads**, **no root**, **no internet permission**, and **no AccessibilityService**.
 
